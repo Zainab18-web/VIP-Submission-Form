@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>VIP Membership Form</title>
+
+  <style>
+    body {
+      background-color: #f2f2f2;
+      font-family: Arial, sans-serif;
+    }
+
+    h1 {
+      text-align: center;
+      color: #333;
+      text-transform: uppercase;
+    }
+
+    form {
+      background-color: white;
+      width: 400px;
+      margin: 20px auto;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px #ccc;
+    }
+
+    label {
+      font-weight: bold;
+      color: #444;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    button {
+      background-color: #007bff;
+      color: white;
+      border: none;
+      padding: 10px;
+      width: 100%;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #0056b3;
+    }
+  </style>
+
+<h1>VIP Membership Application Form</h1>
+
+<form>
+
+  <!-- Basic Info -->
+  <label>Full Name:</label>
+  <input type="text" name="Full Name" placeholder="Full Name" size="40" maxlength="20" required><br><br>
+
+  <label>Email:</label>
+  <input type="email" name="Email" placeholder="Email" size="40" maxlength="30"  required><br><br>
+
+  <label>Phone:</label>
+  <input type="tel" name="Phone" placeholder="03XX-XXXXXXX" size="40" maxlength="20"  required><br><br>
+
+  <!-- New Additions -->
+  <label>Date of Birth:</label>
+  <input type="date" name="dob"  required><br><br>
+
+  <label>Gender:</label>
+  <input type="radio" name="gender" value="male"> Male
+  <input type="radio" name="gender" value="female"> Female
+  <input type="radio" name="gender" value="other"> Other<br><br>
+
+  <label>Country:</label>
+  <select name="country">
+    <option>Pakistan</option>
+    <option>USA</option>
+    <option>UK</option>
+    <option>Canada</option>
+    <option>Other</option>
+  </select><br><br>
+
+   <label>City:</label>
+  <select name="City">
+    <option>Karachi</option>
+    <option>Lahore</option>
+    <option>Islamabad</option>
+    <option>Peshawar</option>
+    <option>Other</option>
+  </select><br><br>
+
+  <label>Profession:</label>
+  <input type="text" name="profession" placeholder="Your Profession" size="40"  required><br><br>
+
+  <label>Choose VIP Package:</label>
+  <select name="package"  required>
+    <option>Basic</option>
+    <option>Premium</option>
+    <option>Elite</option>
+  </select><br><br>
+
+  <label>Your Bio Data:</label><br>
+  <textarea placeholder="Write Your Bio Data" rows="6" cols="40"  required></textarea><br><br>
+
+  <label>Upload Your Profile Picture:</label>
+  <input type="file" name="profile"  required><br><br>
+
+  <!-- Submit Section -->
+  <button type="submit">Submit Application</button>
+
+</form>
+
+</body>
+</html>
